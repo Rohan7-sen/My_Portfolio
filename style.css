@@ -1,0 +1,335 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFDF1;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    background-color: #FFEDC7;
+    padding: 15px 0;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    color: black;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: rgb(57, 10, 226);
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    padding: 4rem 2rem;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+/* ================= BUTTONS ================= */
+
+.buttons {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.btn.dark {
+    background-color: black;
+}
+
+.btn.blue {
+    background-color: rgb(57, 10, 226);
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+/* ================= MOBILE RESPONSIVENESS ================= */
+
+@media (max-width: 768px) {
+
+    .navbar ul {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+}
+
+/* ================= EDUCATION PAGE ================= */
+
+.education {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.education h1 {
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+}
+
+.edu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.edu-card {
+    background-color: #FFEDC7;
+    padding: 2rem;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.edu-card h2 {
+    margin-bottom: 1rem;
+}
+
+.edu-card:hover {
+    transform: translateY(-5px);
+}
+
+/* ================= SKILLS PAGE ================= */
+
+.skills {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.skills h1 {
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.skill-card {
+    background-color: #FFEDC7;
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+.skill-card h2 {
+    margin-bottom: 1rem;
+}
+
+.skill-card ul {
+    list-style: circle;
+    padding-left: 1.2rem;
+    line-height: 1.8;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+/* ================= CONTACT PAGE ================= */
+
+.contact-section {
+    padding: 4rem 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-container {
+    background-color: #FFEDC7;
+    padding: 3rem;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 500px;
+}
+
+.contact-container h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 0.4rem;
+    font-weight: bold;
+}
+
+.form-group input {
+    padding: 0.7rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.submit-btn {
+    margin-top: 1rem;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(10, 123, 216);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    opacity: 0.8;
+}
+
+/* Mobile adjustment */
+@media (max-width: 480px) {
+    .contact-container {
+        padding: 2rem;
+    }
+}
+
+/* ================= BLOG PAGE ================= */
+
+.blog-section {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.blog-section h1 {
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+}
+
+.blog-container {
+    display: grid;
+    gap: 2rem;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.blog-card {
+    background-color: #FFEDC7;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-card img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.blog-content {
+    padding: 2rem;
+    text-align: left;
+}
+
+.blog-content h2 {
+    margin-bottom: 1rem;
+}
+
+.blog-content p {
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Desktop layout */
+@media (min-width: 768px) {
+    .blog-card {
+        flex-direction: row;
+    }
+
+    .blog-card img {
+        width: 40%;
+    }
+
+    .blog-content {
+        width: 60%;
+    }
+}
